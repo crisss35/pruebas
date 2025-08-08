@@ -1,0 +1,4 @@
+Mi nombre es Cristhoper
+Mi apellido es Vargas
+25 años
+Y mi lenguaje preferido es Python
